@@ -1,0 +1,17 @@
+{
+  "name": "dvo-github-actions-fast-pipelines",
+  "displayName": "Fast, Secure GitHub Actions CI/CD with Caching and OIDC (Tối ưu CI/CD GitHub Actions nhanh, bảo mật với Cache và OIDC)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dvo-github-actions-fast-pipelines",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Fast, Secure GitHub Actions CI/CD with Caching and OIDC | Tối ưu CI/CD GitHub Actions nhanh, bảo mật với Cache và OIDC - Xây dựng workflow GitHub Actions tốc độ cao và an toàn bằng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dvo-github-actions-fast-pipelines (Tối ưu CI/CD GitHub Actions nhanh, bảo mật với Cache và OIDC) to my current task",
+    "Validate inputs and checklist for dvo-github-actions-fast-pipelines"
+  ]
+}
